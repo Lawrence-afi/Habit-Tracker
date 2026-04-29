@@ -35,7 +35,7 @@ export default function Dashboard() {
     if (!session) {
       setTimeout(() => {
         router.replace("/login");
-      }, 2000);
+      }, 0);
       return;
     }
 

@@ -14,9 +14,9 @@ export function SplashScreen() {
       );
 
       if (isLoggedIn) {
-        router.push("/dashboard");
+        router.replace("/dashboard");
       } else {
-        router.push("/login");
+        router.replace("/login");
       }
     }, 1200);
 
