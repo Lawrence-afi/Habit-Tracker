@@ -1,0 +1,170 @@
+
+> habit-tracker@0.1.0 test:e2e
+> playwright test
+
+
+Running 10 tests using 2 workers
+
+  x   1 [chromium] › tests\e2e\app.spec.ts:11:7 › Habit Tracker app › shows the splash screen and redirects unauthenticated users to /login (16ms)
+  x   2 [chromium] › tests\e2e\app.spec.ts:25:7 › Habit Tracker app › redirects authenticated users from / to /dashboard (29ms)
+  x   3 [chromium] › tests\e2e\app.spec.ts:45:7 › Habit Tracker app › prevents unauthenticated access to /dashboard (13ms)
+  x   4 [chromium] › tests\e2e\app.spec.ts:52:7 › Habit Tracker app › signs up a new user and lands on the dashboard (19ms)
+  x   5 [chromium] › tests\e2e\app.spec.ts:67:7 › Habit Tracker app › logs in an existing user and loads only that user's habits (14ms)
+  x   6 [chromium] › tests\e2e\app.spec.ts:91:7 › Habit Tracker app › creates a habit from the dashboard (21ms)
+  x   7 [chromium] › tests\e2e\app.spec.ts:112:7 › Habit Tracker app › completes a habit for today and updates the streak (17ms)
+  x   8 [chromium] › tests\e2e\app.spec.ts:135:7 › Habit Tracker app › persists session and habits after page reload (26ms)
+  x   9 [chromium] › tests\e2e\app.spec.ts:157:7 › Habit Tracker app › logs out and redirects to /login (16ms)
+  x  10 [chromium] › tests\e2e\app.spec.ts:173:7 › Habit Tracker app › loads the cached app shell when offline after the app has been loaded once (13ms)
+
+
+  1) [chromium] › tests\e2e\app.spec.ts:11:7 › Habit Tracker app › shows the splash screen and redirects unauthenticated users to /login 
+
+    Error: browserType.launch: Executable doesn't exist at C:\Users\hp\AppData\Local\ms-playwright\chromium_headless_shell-1217\chrome-headless-shell-win64\chrome-headless-shell.exe
+    ╔════════════════════════════════════════════════════════════╗
+    ║ Looks like Playwright was just installed or updated.       ║
+    ║ Please run the following command to download new browsers: ║
+    ║                                                            ║
+    ║     npx playwright install                                 ║
+    ║                                                            ║
+    ║ <3 Playwright Team                                         ║
+    ╚════════════════════════════════════════════════════════════╝
+
+    Error Context: test-results\app-Habit-Tracker-app-show-70bf3-uthenticated-users-to-login-chromium\error-context.md
+
+  2) [chromium] › tests\e2e\app.spec.ts:25:7 › Habit Tracker app › redirects authenticated users from / to /dashboard 
+
+    Error: browserType.launch: Executable doesn't exist at C:\Users\hp\AppData\Local\ms-playwright\chromium_headless_shell-1217\chrome-headless-shell-win64\chrome-headless-shell.exe
+    ╔════════════════════════════════════════════════════════════╗
+    ║ Looks like Playwright was just installed or updated.       ║
+    ║ Please run the following command to download new browsers: ║
+    ║                                                            ║
+    ║     npx playwright install                                 ║
+    ║                                                            ║
+    ║ <3 Playwright Team                                         ║
+    ╚════════════════════════════════════════════════════════════╝
+
+    Error Context: test-results\app-Habit-Tracker-app-redi-e8c9d-ted-users-from-to-dashboard-chromium\error-context.md
+
+  3) [chromium] › tests\e2e\app.spec.ts:45:7 › Habit Tracker app › prevents unauthenticated access to /dashboard 
+
+    Error: browserType.launch: Executable doesn't exist at C:\Users\hp\AppData\Local\ms-playwright\chromium_headless_shell-1217\chrome-headless-shell-win64\chrome-headless-shell.exe
+    ╔════════════════════════════════════════════════════════════╗
+    ║ Looks like Playwright was just installed or updated.       ║
+    ║ Please run the following command to download new browsers: ║
+    ║                                                            ║
+    ║     npx playwright install                                 ║
+    ║                                                            ║
+    ║ <3 Playwright Team                                         ║
+    ╚════════════════════════════════════════════════════════════╝
+
+    Error Context: test-results\app-Habit-Tracker-app-prev-ebe46-ticated-access-to-dashboard-chromium\error-context.md
+
+  4) [chromium] › tests\e2e\app.spec.ts:52:7 › Habit Tracker app › signs up a new user and lands on the dashboard 
+
+    Error: browserType.launch: Executable doesn't exist at C:\Users\hp\AppData\Local\ms-playwright\chromium_headless_shell-1217\chrome-headless-shell-win64\chrome-headless-shell.exe
+    ╔════════════════════════════════════════════════════════════╗
+    ║ Looks like Playwright was just installed or updated.       ║
+    ║ Please run the following command to download new browsers: ║
+    ║                                                            ║
+    ║     npx playwright install                                 ║
+    ║                                                            ║
+    ║ <3 Playwright Team                                         ║
+    ╚════════════════════════════════════════════════════════════╝
+
+    Error Context: test-results\app-Habit-Tracker-app-sign-8c84e--and-lands-on-the-dashboard-chromium\error-context.md
+
+  5) [chromium] › tests\e2e\app.spec.ts:67:7 › Habit Tracker app › logs in an existing user and loads only that user's habits 
+
+    Error: browserType.launch: Executable doesn't exist at C:\Users\hp\AppData\Local\ms-playwright\chromium_headless_shell-1217\chrome-headless-shell-win64\chrome-headless-shell.exe
+    ╔════════════════════════════════════════════════════════════╗
+    ║ Looks like Playwright was just installed or updated.       ║
+    ║ Please run the following command to download new browsers: ║
+    ║                                                            ║
+    ║     npx playwright install                                 ║
+    ║                                                            ║
+    ║ <3 Playwright Team                                         ║
+    ╚════════════════════════════════════════════════════════════╝
+
+    Error Context: test-results\app-Habit-Tracker-app-logs-e2eac-ads-only-that-user-s-habits-chromium\error-context.md
+
+  6) [chromium] › tests\e2e\app.spec.ts:91:7 › Habit Tracker app › creates a habit from the dashboard 
+
+    Error: browserType.launch: Executable doesn't exist at C:\Users\hp\AppData\Local\ms-playwright\chromium_headless_shell-1217\chrome-headless-shell-win64\chrome-headless-shell.exe
+    ╔════════════════════════════════════════════════════════════╗
+    ║ Looks like Playwright was just installed or updated.       ║
+    ║ Please run the following command to download new browsers: ║
+    ║                                                            ║
+    ║     npx playwright install                                 ║
+    ║                                                            ║
+    ║ <3 Playwright Team                                         ║
+    ╚════════════════════════════════════════════════════════════╝
+
+    Error Context: test-results\app-Habit-Tracker-app-creates-a-habit-from-the-dashboard-chromium\error-context.md
+
+  7) [chromium] › tests\e2e\app.spec.ts:112:7 › Habit Tracker app › completes a habit for today and updates the streak 
+
+    Error: browserType.launch: Executable doesn't exist at C:\Users\hp\AppData\Local\ms-playwright\chromium_headless_shell-1217\chrome-headless-shell-win64\chrome-headless-shell.exe
+    ╔════════════════════════════════════════════════════════════╗
+    ║ Looks like Playwright was just installed or updated.       ║
+    ║ Please run the following command to download new browsers: ║
+    ║                                                            ║
+    ║     npx playwright install                                 ║
+    ║                                                            ║
+    ║ <3 Playwright Team                                         ║
+    ╚════════════════════════════════════════════════════════════╝
+
+    Error Context: test-results\app-Habit-Tracker-app-comp-3e381-oday-and-updates-the-streak-chromium\error-context.md
+
+  8) [chromium] › tests\e2e\app.spec.ts:135:7 › Habit Tracker app › persists session and habits after page reload 
+
+    Error: browserType.launch: Executable doesn't exist at C:\Users\hp\AppData\Local\ms-playwright\chromium_headless_shell-1217\chrome-headless-shell-win64\chrome-headless-shell.exe
+    ╔════════════════════════════════════════════════════════════╗
+    ║ Looks like Playwright was just installed or updated.       ║
+    ║ Please run the following command to download new browsers: ║
+    ║                                                            ║
+    ║     npx playwright install                                 ║
+    ║                                                            ║
+    ║ <3 Playwright Team                                         ║
+    ╚════════════════════════════════════════════════════════════╝
+
+    Error Context: test-results\app-Habit-Tracker-app-pers-a49ee-nd-habits-after-page-reload-chromium\error-context.md
+
+  9) [chromium] › tests\e2e\app.spec.ts:157:7 › Habit Tracker app › logs out and redirects to /login 
+
+    Error: browserType.launch: Executable doesn't exist at C:\Users\hp\AppData\Local\ms-playwright\chromium_headless_shell-1217\chrome-headless-shell-win64\chrome-headless-shell.exe
+    ╔════════════════════════════════════════════════════════════╗
+    ║ Looks like Playwright was just installed or updated.       ║
+    ║ Please run the following command to download new browsers: ║
+    ║                                                            ║
+    ║     npx playwright install                                 ║
+    ║                                                            ║
+    ║ <3 Playwright Team                                         ║
+    ╚════════════════════════════════════════════════════════════╝
+
+    Error Context: test-results\app-Habit-Tracker-app-logs-out-and-redirects-to-login-chromium\error-context.md
+
+  10) [chromium] › tests\e2e\app.spec.ts:173:7 › Habit Tracker app › loads the cached app shell when offline after the app has been loaded once 
+
+    Error: browserType.launch: Executable doesn't exist at C:\Users\hp\AppData\Local\ms-playwright\chromium_headless_shell-1217\chrome-headless-shell-win64\chrome-headless-shell.exe
+    ╔════════════════════════════════════════════════════════════╗
+    ║ Looks like Playwright was just installed or updated.       ║
+    ║ Please run the following command to download new browsers: ║
+    ║                                                            ║
+    ║     npx playwright install                                 ║
+    ║                                                            ║
+    ║ <3 Playwright Team                                         ║
+    ╚════════════════════════════════════════════════════════════╝
+
+    Error Context: test-results\app-Habit-Tracker-app-load-74085-he-app-has-been-loaded-once-chromium\error-context.md
+
+  10 failed
+    [chromium] › tests\e2e\app.spec.ts:11:7 › Habit Tracker app › shows the splash screen and redirects unauthenticated users to /login 
+    [chromium] › tests\e2e\app.spec.ts:25:7 › Habit Tracker app › redirects authenticated users from / to /dashboard 
+    [chromium] › tests\e2e\app.spec.ts:45:7 › Habit Tracker app › prevents unauthenticated access to /dashboard 
+    [chromium] › tests\e2e\app.spec.ts:52:7 › Habit Tracker app › signs up a new user and lands on the dashboard 
+    [chromium] › tests\e2e\app.spec.ts:67:7 › Habit Tracker app › logs in an existing user and loads only that user's habits 
+    [chromium] › tests\e2e\app.spec.ts:91:7 › Habit Tracker app › creates a habit from the dashboard 
+    [chromium] › tests\e2e\app.spec.ts:112:7 › Habit Tracker app › completes a habit for today and updates the streak 
+    [chromium] › tests\e2e\app.spec.ts:135:7 › Habit Tracker app › persists session and habits after page reload 
+    [chromium] › tests\e2e\app.spec.ts:157:7 › Habit Tracker app › logs out and redirects to /login 
+    [chromium] › tests\e2e\app.spec.ts:173:7 › Habit Tracker app › loads the cached app shell when offline after the app has been loaded once 

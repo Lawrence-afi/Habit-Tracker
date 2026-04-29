@@ -1,18 +1,41 @@
-import { Session } from "@/types/auth";
-import HabitCard from "./HabitCard";
+"use client";
+import { Habit } from "@/types/habit";
+import { HabitCard } from "./HabitCard";
 
-export default function HabitList({ habits }: Session[]) {
-  if (habits) {
-    return <div>no habits yet</div>;
+type HabitListProps = {
+  habits: Habit[];
+  onEdit: (habit: Habit) => void;
+  onDelete: (habit: Habit) => void;
+  onToggle: (habit: Habit) => void;
+};
+
+export function HabitList({
+  habits,
+  onEdit,
+  onDelete,
+  onToggle,
+}: HabitListProps) {
+  if (!habits || habits.length === 0) {
+    return (
+      <div data-testid="empty-state" className="text-center py-8">
+        <p className="text-gray-500">No habits yet. Create your first habit!</p>
+      </div>
+    );
   }
 
   return (
-    <>
-          <div>{habits.map((habit) :  => {
-
-                  <HabitCard category="" frequency="" progressText=""  completed="" title="" icon="" onDelete={} onEdit={} onToggle={}/>
-          
-          })}</div>
-    </>
+    <div className="space-y-4">
+      {habits.map((habit) => (
+        <HabitCard
+          key={habit.id}
+          habit={habit}
+          onEdit={onEdit}
+          onDelete={onDelete}
+          onToggle={onToggle}
+        />
+      ))}
+    </div>
   );
 }
+
+export default HabitList;

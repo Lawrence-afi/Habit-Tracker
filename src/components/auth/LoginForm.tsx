@@ -2,11 +2,14 @@
 import { Zap } from "lucide-react";
 import { useRouter } from "next/navigation";
 import { useForm } from "react-hook-form";
-import { User } from "@/types/auth";
+import { login } from "@/lib/auth";
 
 export function LoginForm() {
   const router = useRouter();
-  const { register, handleSubmit, setError } = useForm({
+  const {
+    register,
+    handleSubmit,
+  } = useForm({
     defaultValues: {
       email: "",
       password: "",
@@ -19,31 +22,13 @@ export function LoginForm() {
   };
 
   const onSubmit = (value: Value) => {
+    const result = login(value.email, value.password);
 
-   
-    let usersStored: User[] = JSON.parse(
-      localStorage.getItem("habit-tracker-users") || "[]",
-    );
-
-    const checkUser = usersStored.find(
-      (user: User) =>
-        user.email === value.email && user.password === value.password,
-    );
-    if (checkUser) {
-      let sessionString = JSON.stringify({
-        userId: checkUser?.id,
-        email: checkUser.email,
-      });
-      localStorage.setItem("habit-tracker-session", sessionString);
-      
+    if (result.success) {
       router.push("/dashboard");
+    } else {
+      alert(result.error || "Invalid email or password");
     }
-    else {
-    alert("invalid Credentials")
-    }
-    console.log("==== users ====");
-    console.log(checkUser);
-
   };
 
   return (
@@ -58,22 +43,29 @@ export function LoginForm() {
         onSubmit={handleSubmit(onSubmit)}
       >
         <div className="lg:w-[366px] w-[90%] space-y-4 flex flex-col">
-          <label htmlFor="">Email Address</label>
+          <label htmlFor="auth-login-email">Email Address</label>
           <input
+            id="auth-login-email"
+            data-testid="auth-login-email"
             type="text"
             className="bg-[#ECEDF7] w-full h-[55px] rounded-full block mx-auto"
             {...register("email")}
           />
         </div>
         <div className="lg:w-[366px] w-[90%] space-y-4 flex flex-col justify-start gap-">
-          <label htmlFor="">Enter Password</label>
+          <label htmlFor="auth-login-password">Enter Password</label>
           <input
+            id="auth-login-password"
+            data-testid="auth-login-password"
             type="text"
             className="bg-[#ECEDF7]   w-full  h-[55px] rounded-full block mx-auto"
             {...register("password")}
           />
         </div>
-        <button className="bg-[#0058BE] w-[90%] mt-4 lg:w-91.5 h-13.75 text-white rounded-full font-bold text-lg lg:text-2xl">
+        <button
+          data-testid="auth-login-submit"
+          className="bg-[#0058BE] w-[90%] mt-4 lg:w-91.5 h-13.75 text-white rounded-full font-bold text-lg lg:text-2xl"
+        >
           Login
         </button>
       </form>

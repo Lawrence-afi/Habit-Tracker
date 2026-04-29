@@ -1,14 +1,14 @@
 "use client";
 import { Dot } from "lucide-react";
 import Image from "next/image";
-import { useState, useEffect } from "react";
+import { useEffect } from "react";
 import { useRouter } from "next/navigation";
 
 export function SplashScreen() {
   const router = useRouter();
 
   useEffect(() => {
-    setTimeout(() => {
+    const timer = setTimeout(() => {
       const isLoggedIn = JSON.parse(
         localStorage.getItem("habit-tracker-session") || "null",
       );
@@ -18,11 +18,16 @@ export function SplashScreen() {
       } else {
         router.push("/login");
       }
-    }, 2000);
-  }, []);
+    }, 1200);
+
+    return () => clearTimeout(timer);
+  }, [router]);
 
   return (
-    <div className="bg-[url('/background.png')] bg-cover bg-white bg-center bg-no-repeat h-screen flex justify-center items-center">
+    <div
+      data-testid="splash-screen"
+      className="bg-[url('/background.png')] bg-cover bg-white bg-center bg-no-repeat h-screen flex justify-center items-center"
+    >
       <section className="space-y-4">
         <figure>
           <Image

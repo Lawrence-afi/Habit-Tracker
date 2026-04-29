@@ -1,0 +1,92 @@
+
+> habit-tracker@0.1.0 lint
+> eslint
+
+
+C:\Users\hp\Documents\GitHub\habit-tracker\src\app\dashboard\page.tsx
+   32:5   error  Error: Cannot access variable before it is declared
+
+`loadHabits` is accessed before it is declared, which prevents the earlier access from updating when this value changes over time.
+
+C:\Users\hp\Documents\GitHub\habit-tracker\src\app\dashboard\page.tsx:32:5
+  30 |     }
+  31 |
+> 32 |     loadHabits();
+     |     ^^^^^^^^^^ `loadHabits` accessed before it is declared
+  33 |     setIsLoading(false);
+  34 |   }, [router]);
+  35 |
+
+C:\Users\hp\Documents\GitHub\habit-tracker\src\app\dashboard\page.tsx:36:3
+  34 |   }, [router]);
+  35 |
+> 36 |   const loadHabits = () => {
+     |   ^^^^^^^^^^^^^^^^^^^^^^^^^^
+> 37 |     const session = getSession();
+     | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+> 38 |     if (session) {
+     | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+> 39 |       const userHabits = getUserHabits(session.userId);
+     | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+> 40 |       setHabits(userHabits);
+     | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+> 41 |     }
+     | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+> 42 |   };
+     | ^^^^^ `loadHabits` is declared here
+  43 |
+  44 |   const handleCreateHabit = (data: HabitFormData) => {
+  45 |     const session = getSession();  react-hooks/immutability
+   33:5   error  Error: Calling setState synchronously within an effect can trigger cascading renders
+
+Effects are intended to synchronize state between React and external systems such as manually updating the DOM, state management libraries, or other platform APIs. In general, the body of an effect should do one or both of the following:
+* Update external systems with the latest state from React.
+* Subscribe for updates from some external system, calling setState in a callback function when external state changes.
+
+Calling setState synchronously within an effect body causes cascading renders that can hurt performance, and is not recommended. (https://react.dev/learn/you-might-not-need-an-effect).
+
+C:\Users\hp\Documents\GitHub\habit-tracker\src\app\dashboard\page.tsx:33:5
+  31 |
+  32 |     loadHabits();
+> 33 |     setIsLoading(false);
+     |     ^^^^^^^^^^^^ Avoid calling setState() directly within an effect
+  34 |   }, [router]);
+  35 |
+  36 |   const loadHabits = () => {                                                                                                                                                                                               react-hooks/set-state-in-effect
+  168:49  error  `"` can be escaped with `&quot;`, `&ldquo;`, `&#34;`, `&rdquo;`                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                          react/no-unescaped-entities
+  168:70  error  `"` can be escaped with `&quot;`, `&ldquo;`, `&#34;`, `&rdquo;`                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                          react/no-unescaped-entities
+
+C:\Users\hp\Documents\GitHub\habit-tracker\src\app\layout.tsx
+  2:10  warning  'Geist' is defined but never used       @typescript-eslint/no-unused-vars
+  2:17  warning  'Geist_Mono' is defined but never used  @typescript-eslint/no-unused-vars
+
+C:\Users\hp\Documents\GitHub\habit-tracker\src\app\page.tsx
+  1:8  warning  'Image' is defined but never used  @typescript-eslint/no-unused-vars
+
+C:\Users\hp\Documents\GitHub\habit-tracker\src\components\auth\LoginForm.tsx
+  12:5   warning  'setError' is assigned a value but never used  @typescript-eslint/no-unused-vars
+  13:18  warning  'errors' is assigned a value but never used    @typescript-eslint/no-unused-vars
+
+C:\Users\hp\Documents\GitHub\habit-tracker\src\components\auth\SignupForm.tsx
+  9:35  warning  'setError' is assigned a value but never used  @typescript-eslint/no-unused-vars
+
+C:\Users\hp\Documents\GitHub\habit-tracker\src\components\shared\SplashScreen.tsx
+  4:10  warning  'useState' is defined but never used  @typescript-eslint/no-unused-vars
+
+C:\Users\hp\Documents\GitHub\habit-tracker\src\lib\streaks.ts
+  22:7  error  'currentDate' is never reassigned. Use 'const' instead  prefer-const
+
+C:\Users\hp\Documents\GitHub\habit-tracker\tests\integration\auth-flow.test.tsx
+  3:10  warning  'saveSession' is defined but never used   @typescript-eslint/no-unused-vars
+  3:23  warning  'clearSession' is defined but never used  @typescript-eslint/no-unused-vars
+  3:37  warning  'saveUsers' is defined but never used     @typescript-eslint/no-unused-vars
+  4:10  warning  'User' is defined but never used          @typescript-eslint/no-unused-vars
+
+C:\Users\hp\Documents\GitHub\habit-tracker\tests\integration\habit-form.test.tsx
+   4:10  warning  'getHabitSlug' is defined but never used  @typescript-eslint/no-unused-vars
+  12:3   warning  'saveHabits' is defined but never used    @typescript-eslint/no-unused-vars
+  13:3   warning  'getSession' is defined but never used    @typescript-eslint/no-unused-vars
+
+✖ 19 problems (5 errors, 14 warnings)
+  1 error and 0 warnings potentially fixable with the `--fix` option.
+
