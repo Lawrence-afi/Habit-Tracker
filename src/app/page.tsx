@@ -1,0 +1,13 @@
+import Image from "next/image";
+import { SplashScreen } from "@/components/shared/SplashScreen";
+
+
+
+export default function Home() {
+
+ 
+
+  return (
+      <SplashScreen></SplashScreen>
+  );
+}
